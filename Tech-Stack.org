@@ -1,0 +1,38 @@
+** Tech Stack Summary
+
+-  MicroFrontend
+-  MicroServices
+-  API First approach
+
+| Layer              | Technology Used                                                                 |
+|--------------------|----------------------------------------------------------------------------------|
+| Frontend           | React, TypeScript, SASS, Bootstrap, React Bootstrap                             |
+| Frontend Tools     | React Hook Form, Yup, Axios, Jotai, Tanstack Query, React Router, Webpack       |
+| Micro Frontend     | Module Federation (host/remote structure)                                       |
+| Backend            | Spring Boot, Java, JPA, PostgreSQL                                              |
+| Architecture       | Microservices, REST APIs                                                        |
+| AI & Parsing       | Gemini API (for feedback & ATS), Python Resume Parser                           |
+| Authentication     | WorkOS (SSO & IAM)                                                              |
+| Storage            | Vercel Storage (initial), S3 (future)                                           |
+| Deployment         | Vercel (Frontend), AWS (Backend)                                                |
+| CI/CD              | Jenkins, SonarQube                                                            |
+| Analytics          | PostHog                                                                         |
+
+
+** Squad Overview
+
+In ancient lore, the Chola, Chera, and Pandya kings are said to have joined forces during great wars, including supporting the Pandavas in the Mahabharata. This “historic alliance” can be your theme, symbolizing that each squad (kingdom) contributes to one mighty cause — the Raavana system.
+
+
+
+| Squad Role       | Squad Name in Tamil                    | Meaning & Symbolism                                            |
+|------------------|----------------------------------------|----------------------------------------------------------------|
+| Admin Squad      | சோழ தூதுகள்         | Chola Envoys – Strategists and builders of order              |
+| Student Squad    | பாண்டிய முன்னோடிகள்  | Pandya Forerunners – Learners, explorers of skills            |
+| Recruiter Squad  | சேரர் ஆய்வாளர்கள்     | Chera Evaluators – Assessors of talent and selectors          |
+
+
+** Cross-cutting Squad 
+
+Transversal squad focused on infrastructure, repo setup, CI/CD, DB & cloud prep before kicking off the core development of Raavanaa by all three squads.
+
