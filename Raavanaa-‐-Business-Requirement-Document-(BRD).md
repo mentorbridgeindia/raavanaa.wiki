@@ -1,4 +1,3 @@
-# Raavanaa - Business Requirements Document (BRD)
 
 ## Overview
 **Raavana** is a unified platform built to connect institutions, students, and recruiters through a skill-driven ecosystem. The system simplifies recruitment, empowers students to showcase their skills, and enables institutions to manage and highlight talent efficiently.
