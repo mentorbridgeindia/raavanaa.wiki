@@ -21,7 +21,7 @@
 
 ** Squad Overview
 
-In ancient lore, the Chola, Chera, and Pandya kings are said to have joined forces during great wars, including supporting the Pandavas in the Mahabharata. This “historic alliance” can be your theme, symbolizing that each squad (kingdom) contributes to one mighty cause — the Raavana system.
+In ancient lore, the Chola, Chera, and Pandya kings are said to have joined forces during great wars, including supporting the Pandavas in the Mahabharata. This “historic alliance” can be your theme, symbolizing that each squad (kingdom) contributes to one mighty cause — the Raavanaa system.
 
 
 
@@ -29,10 +29,21 @@ In ancient lore, the Chola, Chera, and Pandya kings are said to have joined forc
 |------------------|----------------------------------------|----------------------------------------------------------------|
 | Admin Squad      | சோழ தூதுகள்         | Chola Envoys – Strategists and builders of order              |
 | Student Squad    | பாண்டிய முன்னோடிகள்  | Pandya Forerunners – Learners, explorers of skills            |
-| Recruiter Squad  | சேரர் ஆய்வாளர்கள்     | Chera Evaluators – Assessors of talent and selectors          |
+| Recruiter Squad | சேரர் ஆய்வாளர்கள்     | Chera Evaluators – Assessors of talent and selectors          |
 
 
 ** Cross-cutting Squad 
 
 Transversal squad focused on infrastructure, repo setup, CI/CD, DB & cloud prep before kicking off the core development of Raavanaa by all three squads.
+
+
+** Micro Frontend (MFE) App Names
+
+| Module           | MFE Name              | Description                                                                 |
+|------------------|------------------------|-----------------------------------------------------------------------------|
+| Host             | `raavanaa-host-ui`      | Host UI (Root app) for hosting all three MFE modules    |
+| Admin Module     | `raavanaa-admin-ui`     | UI for institutional admins to manage drives, departments, and insights    |
+| Student Module   | `raavanaa-student-ui`   | UI for students to manage profiles, resumes, and job applications          |
+| Recruiter Module | `raavanaa-recruiter-ui` | UI for recruiters to assess students, view skill matrix, and give feedback |
+
 
